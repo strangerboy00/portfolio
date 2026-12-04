@@ -66,6 +66,7 @@ export interface PortfolioData {
     graduationYear: string;
     cgpa: string;
     email: string;
+    website: string;
     socials: {
       github: string;
       githubHandle: string;
@@ -120,6 +121,7 @@ export const portfolioData: PortfolioData = {
     graduationYear: 'August 2029',
     cgpa: '8.3 / 10',
     email: 'bagariyarajkumar@gmail.com',
+    website: 'rajkumarbagariya.me',
     socials: {
       github: 'https://github.com/strangerboy00',
       githubHandle: 'github.com/strangerboy00',

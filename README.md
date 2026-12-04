@@ -2,7 +2,7 @@
 
 Minimalist editorial portfolio for **Rajkumar Bagariya** (B.Tech Artificial Intelligence & Data Science, JECRC Foundation), built with **React + TypeScript + Vite** and deployed on **Vercel**.
 
-Live site: https://rajkumar-bagariya-portfolio.vercel.app
+Live site: https://rajkumarbagariya.me
 
 ## Project Structure
 

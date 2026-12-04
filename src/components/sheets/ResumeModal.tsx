@@ -37,6 +37,7 @@ export function ResumeModal({ isOpen, onClose, data }: ResumeModalProps) {
               </div>
               <div className="resume-sheet-meta">
                 <div>{profile.email}</div>
+                <div>{profile.website}</div>
                 <div>
                   {profile.location} · {profile.socials.githubHandle}
                 </div>
